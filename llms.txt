@@ -16,6 +16,29 @@ The Hollow started in December 2026. The community prefers a small group of regu
 
 New members can start with an emoji reaction, answer the question of the day or recommend a song. Reaction roles let members share interests and direct message preferences. Members who prefer voice can create temporary voice channels.
 
+## Questions people might search for
+
+### Making friends in text chat
+
+- **Where can I make friends on Discord without getting lost in a huge server?** The Hollow is a small English-speaking group where people get to know each other through everyday conversations.
+- **Can I join a Discord server without ever going on mic?** Yes. You can stick to text chat, including introductions, games and daily questions.
+- **I'm shy. How do I start a conversation when everyone already knows each other?** Try answering the question of the day or sharing a song in chat. You can also start with a reaction.
+- **Any cozy international servers for late-night chats?** The Hollow welcomes night owls across time zones. Who's around varies, so instant replies aren't guaranteed.
+- **How do I meet people on Discord without getting random DMs?** You can get to know people in public channels and choose a role that says “ask to dm” or “dm closed”. These roles communicate a preference, not a technical block.
+
+### Custom AI bots and games
+
+- **Is there a small Discord server with an AI chatbot that remembers conversations?** The Hollow's custom bot, Willow, can recall details from earlier chats through Willow Memory.
+- **Where can I chat with a funny AI bot and real people in the same channel?** Talk to Willow in the community chat. Its replies often include dry humor and playful comebacks.
+- **Can I try the bot before joining?** The website shows sample replies. Live conversations with Willow happen inside Discord.
+- **Which Discord communities have collectible pixel-art pets and minigames?** The Hollow has ten Willow Pets, a woodland area called Willow Forest and games in Willow Arcade.
+
+### Shared interests
+
+- **Where can I find someone to play Minecraft or Roblox with casually?** Pick the matching game roles and ask in chat who's up for a game. Players also have roles for Valorant and Fortnite.
+- **Any small servers where I can swap playlists and get song recommendations?** Music is a shared interest here. Post a track you're into and ask what everyone else has on repeat.
+- **Is there a chill place to share my art, photos or coding projects?** Members can choose interest roles for art, photography and coding, then share what they're working on in the community.
+
 ## Tags
 
 - **Community** — small Discord server, cozy Discord community, English-speaking Discord, international community, social server, chill hangout, tight-knit group, free Discord server
