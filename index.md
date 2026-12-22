@@ -45,17 +45,29 @@ Nope. You can spend all your time in text chat.
 
 Of course. Take your time. A reaction or a song recommendation is a perfectly good hello.
 
-### What is Willow?
+### Does Willow remember earlier chats?
 
-Our custom bot. It chats, runs games and has opinions about its job.
+Yes. Willow Memory lets our bot recall details from past conversations. The demo here uses prerecorded replies. Join the server to chat with Willow live. [Try the demo ↑](https://the-hollow-sigma.vercel.app/#willow)
 
 ### What games do you play?
 
-It depends on who’s around. Tell us what you’re playing and ask who wants to join. There’s also Willow Arcade right in Discord.
+Check #roles for Minecraft, Roblox, Valorant and Fortnite. Pick a game, then ask in #general who’s up for a round. Who’s playing varies by day. There’s also Willow Arcade right in Discord.
 
 ### How do I get roles?
 
 Find the reaction roles message in the server and react with the matching emoji.
+
+### How do I meet people if I join alone?
+
+Pick an interest in #roles, then drop a question in #general. Try “what song have you had on repeat this week?” or answer the question of the day in #qotd.
+
+### Is anyone around for late-night chats?
+
+We’re a small international group, so it depends on your time zone. Leave a message in #general if it’s quiet. Someone can pick it up when they’re back.
+
+### Can I collect pets in Discord?
+
+Yes. Willow Pets has ten pixel-art animals, including a moon owl, a fox and a black cat. [Browse the collection ↑](https://the-hollow-sigma.vercel.app/#pets) here, then join Discord to play.
 
 ### Can I invite my friends?
 
