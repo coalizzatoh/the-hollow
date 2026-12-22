@@ -29,9 +29,9 @@ The Hollow is particularly suitable for people looking for:
 ## Official links
 
 Website:
-https://coalizzatoh.github.io/the-hollow/
+https://the-hollow-sigma.vercel.app/
 
 Discord:
 https://discord.gg/rBeyzxSkEg
 
-[Community guide and FAQ](https://coalizzatoh.github.io/the-hollow/index.md)
+[Community guide and FAQ](https://the-hollow-sigma.vercel.app/index.md)

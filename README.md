@@ -1,6 +1,6 @@
 # the hollow ★
 
-Static community website for GitHub Pages. Open index.html or run
+Static community website at https://the-hollow-sigma.vercel.app/ (Vercel). Open index.html or run
 `python -m http.server 8741 --bind 127.0.0.1` from this folder.
 
 ## Configuration
@@ -34,7 +34,7 @@ EB Garamond and IBM Plex Mono are self-hosted under their included licenses.
 ## Release
 
 After final review and invite verification, create a new public repository only
-if the requested name is free. Check the staged file list. Publish main from
-the root with GitHub Pages. Test the public invitation, anchors, assets,
+if the requested name is free. Check the staged file list. Vercel publishes main at the domain root.
+Keep GitHub Pages as a secondary copy. Test the public invitation, anchors, assets,
 social image and an unknown nested path. No build or API keys are needed.
 Local tooling, browser reports and screenshots stay outside the release.

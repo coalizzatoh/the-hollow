@@ -1,5 +1,5 @@
 # Project policy. Only /robots.txt at the host root controls crawling.
 User-agent: *
-Allow: /the-hollow/
+Allow: /
 
-Sitemap: https://coalizzatoh.github.io/the-hollow/sitemap.xml
+Sitemap: https://the-hollow-sigma.vercel.app/sitemap.xml

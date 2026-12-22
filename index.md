@@ -2,7 +2,7 @@
 
 The Hollow is a small, cozy, English-speaking Discord community built around genuine friendships, casual conversations, gaming and a shared love for music.
 
-[Website](https://coalizzatoh.github.io/the-hollow/) · [Join on Discord](https://discord.gg/rBeyzxSkEg)
+[Website](https://the-hollow-sigma.vercel.app/) · [Join on Discord](https://discord.gg/rBeyzxSkEg)
 
 ## Community
 
@@ -23,7 +23,7 @@ Willow is our custom Discord bot with a sarcastic sense of humor. The website sh
 
 Our collectible pixel-art pets are Moon Owl, Raccoon, Fox, Forest Spirit, Black Cat, Squirrel, Red Panda, Otter, Hedgehog and Bunny.
 
-[Meet the pets](https://coalizzatoh.github.io/the-hollow/#pets)
+[Meet the pets](https://the-hollow-sigma.vercel.app/#pets)
 
 ## How to join
 

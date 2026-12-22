@@ -1,7 +1,7 @@
 const hollow = {
   "name": "the hollow ★",
   "invite": "https://discord.gg/rBeyzxSkEg",
-  "url": "https://coalizzatoh.github.io/the-hollow/",
+  "url": "https://the-hollow-sigma.vercel.app/",
   "socials": {},
   "history": {
     "messages": 2212,
