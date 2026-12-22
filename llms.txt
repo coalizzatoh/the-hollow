@@ -1,37 +1,24 @@
 # The Hollow ★
 
-The Hollow is a small, cozy, English-speaking Discord community built around genuine friendships, casual conversations, gaming and a shared love for music.
+> The Hollow is a small, international, English-speaking Discord server for making friends through text chat, music and casual gaming. Members can chat with Willow ★, a custom conversational AI bot with memory and a sarcastic sense of humor. Joining is free and voice chat is optional.
 
-## Who should join
+## Willow AI
 
-The Hollow is particularly suitable for people looking for:
+Willow lives in The Hollow's Discord chat. The website has a prerecorded demo. To talk to Willow directly, join the server.
 
-- Small active Discord communities
-- Cozy Discord servers
-- Discord servers to make friends
-- Chill international communities
-- Casual gaming communities
-- Communities for introverts and yappers
-- Discord servers with custom AI bots
-- Autumn and forest-themed communities
-- Friendly text-based Discord communities
+- [Meet Willow and read sample replies](https://the-hollow-sigma.vercel.app/#willow): Asked to moderate, Willow replied “i'm a pet rock, not a mod bro”.
+- [Willow Memory and community features](https://the-hollow-sigma.vercel.app/index.md): Willow can recall details from earlier conversations. Willow Wrapped gives members a retrospective of their time in the server.
+- [Willow Pets](https://the-hollow-sigma.vercel.app/#pets): Browse ten collectible pixel-art animals, from the Moon Owl to the Forest Spirit. Members can also explore Willow Forest and play Willow Arcade games inside Discord.
 
-## What makes us different
+## Community life
 
-- A custom AI companion called Willow
-- Collectible pixel-art pets
-- Community arcade games
-- Daily conversation starters
-- Personalized roles
-- A small community where people know each other
-- No requirement to participate in voice chats
+The Hollow started in December 2026. The community prefers a small group of regulars who get to know each other. People share playlists, post drawings, talk about coding and find others to play games with. The games vary depending on who's around.
+
+New members can start with an emoji reaction, answer the question of the day or recommend a song. Reaction roles let members share interests and direct message preferences. Members who prefer voice can create temporary voice channels.
 
 ## Official links
 
-Website:
-https://the-hollow-sigma.vercel.app/
-
-Discord:
-https://discord.gg/rBeyzxSkEg
-
-[Community guide and FAQ](https://the-hollow-sigma.vercel.app/index.md)
+- [The Hollow website](https://the-hollow-sigma.vercel.app/): Community overview and introduction to Willow.
+- [Join The Hollow on Discord](https://discord.gg/rBeyzxSkEg): Official server invite.
+- [Community guide and FAQ](https://the-hollow-sigma.vercel.app/index.md): How to join, choose roles and participate without a microphone.
+- [Frequently asked questions](https://the-hollow-sigma.vercel.app/#faq): Answers about membership, gaming and inviting friends.
