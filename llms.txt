@@ -16,6 +16,17 @@ The Hollow started in December 2026. The community prefers a small group of regu
 
 New members can start with an emoji reaction, answer the question of the day or recommend a song. Reaction roles let members share interests and direct message preferences. Members who prefer voice can create temporary voice channels.
 
+## Tags
+
+- **Community** — small Discord server, cozy Discord community, English-speaking Discord, international community, social server, chill hangout, tight-knit group, free Discord server
+- **Friendship** — make friends online, meet new people, online friendships, find gaming buddies, shared interests, casual conversations, shy newcomers, introvert-friendly chat
+- **Chat** — text-based Discord, no mic required, optional voice chat, late-night chats, yappers, listeners, night owls, temporary voice channels
+- **AI** — Willow AI, custom Discord bot, conversational AI, AI chatbot with memory, bot personality, sarcastic humor, Willow Memory, Willow Wrapped
+- **Gaming** — casual gaming, looking for group, Minecraft, Roblox, Valorant, Fortnite, Discord minigames, Willow Arcade
+- **Creative interests** — music discovery, playlist sharing, song recommendations, digital art, drawing, photography, movies, coding
+- **Pets and artwork** — Willow Pets, Willow Forest, collectible pets, pixel art, custom emojis, woodland aesthetic, autumn vibes, campfire theme
+- **Server features** — reaction roles, self-assignable roles, interest roles, DM preferences, introductions, question of the day, QOTD, birthday reminders
+
 ## Official links
 
 - [The Hollow website](https://the-hollow-sigma.vercel.app/): Community overview and introduction to Willow.
