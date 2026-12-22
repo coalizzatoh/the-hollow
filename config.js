@@ -8,7 +8,7 @@ const hollow = {
     "dates": "December 19–20, 2026"
   },
   "verification": {
-    "google": "",
+    "google": "B7LOnpmf514RJBWUBwN4pQVZhC8A1qtcvpJUYwPNF5Y",
     "bing": ""
   }
 };
